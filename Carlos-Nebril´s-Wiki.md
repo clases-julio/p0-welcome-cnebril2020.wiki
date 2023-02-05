@@ -3,13 +3,13 @@
 En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus herramientas y útiles comandos que nos acompañaran hasta el fin del cuatrimestre. Vamos a empezar con los comandos básicos de trabajo en los cualquier repositorio de GitHub estándar:
 
 1. git clone <nombre del repositorio> 
-* hacemos una copia local del codigo en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet. 
+* Hacemos una copia local del codigo en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet. 
 2. vim README.md
-* usamos cualquier editor de textos (en este caso "vim") para modificar lo que seria nuestra piedra angular del repositorio: **README.md**.
+* Usamos cualquier editor de textos (en este caso "vim") para modificar lo que seria nuestra piedra angular del repositorio: **README.md**.
 3. git status 
-* conseguimos saber si queda algún archivo por introducir en el seguimiento (documento creado recientemente) o algún otro cambio que hayamos realizado.
+* Conseguimos saber si queda algún archivo por introducir en el seguimiento (documento creado recientemente) o algún otro cambio que hayamos realizado.
 4. git add <nombre del archivo>
-* introducimos en el seguimiento un archivo.
+* Introducimos en el seguimiento un archivo.
 5. git commit -m <comentario>
 * Confirmamos los cambios una vez hemos introducido los archivos en seguimiento.
 6. git commit -a 

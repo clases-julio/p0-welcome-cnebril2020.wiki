@@ -21,4 +21,4 @@ En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus he
 
 * Los archivos compilados no se incluyen en el seguimiento. Los códigos se compilan en cada máquina ya que puede haber variaciones en el comportamiento dependiendo diversos factores como el sistema operativo. No nos tiene que asustar que el `git status` nos indique que hemos dejado estos archivos sin seguimiento ya que, en este caso, es lo que queremos.
 
-* `git clone <url del repositorio> <"X">` --> renombra el prompt a **X**.
+* `git clone <url del repositorio> <"X">` --> renombra la carpeta a **X**.

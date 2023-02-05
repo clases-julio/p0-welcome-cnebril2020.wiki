@@ -2,6 +2,12 @@
 
 En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus herramientas y útiles comandos que nos acompañaran hasta el fin del cuatrimestre. Vamos a empezar con los comandos básicos de trabajo en los cualquier repositorio de GitHub estándar:
 
+| Command | Description |
+| ------- | ----------- |
+| `git clone <nombre del repositorio>` | Hacemos una copia local del código en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet.  |
+| `git branch` | List branches (the asterisk denotes the current branch) |
+
+
 1. `git clone <nombre del repositorio>` 
 * Hacemos una copia local del codigo en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet. 
 2. `vim README.md`

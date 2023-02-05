@@ -4,7 +4,7 @@ En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus he
 
 | Command | Description |
 | ------ | ----------- |
-| `git clone <url del repo>` | Hacemos una copia local del código en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet.  |
+| `git clone <url del repositorio>` | Hacemos una copia local del código en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet.  |
 | `vim README.md` | Usamos cualquier editor de textos (en este caso "vim") para modificar lo que seria nuestra piedra angular del repositorio: **README.md**. |
 | `git status`  | Conseguimos saber si queda algún archivo por introducir en el seguimiento (documento creado recientemente) o algún otro cambio que hayamos realizado. |
 | `git add <nombre del archivo>` | Introducimos en el seguimiento un archivo. |
@@ -12,6 +12,7 @@ En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus he
 | `git commit -a`  | Confirmamos todos los cambios sin necesidad de hacer seguimiento a ningún archivo. |
 | `git push` | Actualizo los cambios en la nube. GitHub te pedirá tu contraseña, en realidad, se refiere al **token**. |
 
+Normalmente `git push` nunca fallará si somos los únicos que estamos editando un único repositorio pero a veces, como nos paso en esta misma clase, el comando falló...¿Por qué? En este caso la incidencia la causo intentar subir un archivo local
 
 
 

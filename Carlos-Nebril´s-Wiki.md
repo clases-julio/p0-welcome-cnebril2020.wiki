@@ -5,7 +5,7 @@ En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus he
 1. `git clone <nombre del repositorio>` 
 
 ***
-> * Hacemos una copia local del codigo en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet. 
+* * Hacemos una copia local del codigo en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet. 
 2. `vim README.md`
 * Usamos cualquier editor de textos (en este caso "vim") para modificar lo que seria nuestra piedra angular del repositorio: **README.md**.
 3. `git status` 

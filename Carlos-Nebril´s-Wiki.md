@@ -2,7 +2,7 @@
 
 ## Primeros pasos en GitHub
 
-En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus herramientas y útiles comandos que nos acompañaran hasta el fin del cuatrimestre. Vamos a empezar con los comandos básicos de trabajo en los cualquier repositorio de GitHub estándar:
+En esta clase de iniciación en el entorno de GitHub, cubrimos algunas de sus herramientas y útiles comandos que nos acompañaran hasta el fin del cuatrimestre. Vamos a empezar con los comandos básicos de trabajo en los cualquier repositorio de GitHub estándar:
 
 | Command | Description |
 | ------ | ----------- |

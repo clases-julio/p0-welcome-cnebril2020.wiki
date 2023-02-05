@@ -11,15 +11,14 @@ En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus he
 | `git commit -m <comentario>` | Confirmamos los cambios una vez hemos introducido los archivos en seguimiento. |
 | `git commit -a`  | Confirmamos todos los cambios sin necesidad de hacer seguimiento a ningún archivo. |
 | `git push` | Actualizo los cambios en la nube. GitHub te pedirá tu contraseña, en realidad, se refiere al **token**. |
+| `git pull` | Actualiza los archivos locales al último *commit* del repositorio subido en la nube. |
 
-Normalmente `git push` nunca fallará si somos los únicos que estamos editando un único repositorio pero a veces, como nos paso en esta misma clase, el comando falló...¿Por qué? En este caso la incidencia la causo intentar subir un archivo local
+## Problemas y/o comentarios.
 
+* Normalmente `git push` nunca fallará si somos los únicos que estamos editando un único repositorio pero a veces, como nos paso en esta misma clase, el comando falló...¿Por qué? En este caso la incidencia la causo intentar subir un archivo local el cual no estaba actualizado con la rama master, es decir, la que se encuentra en la nube. Si se permite la fusión (merge) es que GitHub lo puede gestionar de forma independiente, en caso contrario, tendríamos que fusionar los contenidos manualmente. Otra solución es realizar un `git pull`.
 
+* GitHub ignora las carpetas vacias, lo cúal puede ser un problema en ciertas ocasiones. Para solucionarlo podemos crear un archivo vacío --> `touch .aa`
 
- En este caso el git push ha fallado ¿Por qué? partir de un master modificado a posteriori de tu modificacion. Si permite la fusión (merge) es que GitHub lo puede solucionar solo, en caso de que esto no este disponible --> crear otra carpeta de trabajo, donde vuelves a clonar el repositorio, e intento meter todas las modificaciones anteriores (fusión manual) Cuando he hecho varias modificaciones (borrar, modificar...) se suele hacer el git commit -a. Te despliega un editor de texto "vim" o el que sea, añades un comentario y lo sube. gitHub ignora las Carpetas vacías (problema) --> solución para esto: crear un archivo vacio "touch .aa".
+* Los archivos compilados no se incluyen en el seguimiento. Los códigos se compilan en cada máquina ya que puede haber variaciones en el comportamiento dependiendo diversos factores como el sistema operativo. No nos tiene que asustar que el `git status` nos indique que hemos dejado estos archivos sin seguimiento ya que, en este caso, es lo que queremos.
 
-Si has hecho varias modificaciones se puede hacer sin el amen --> se puede hacer manualmente, es decir, git rm para sacar del seguimiento un archivo y git add para añadir al seguimiento.
-
-archivos compilados --> no se meten en seguimiento. Los codigos se compilan en cada maquina, para que subir un compilado si lo vas a volver a generar. Se puede dejar sin seguimiento a alguenos archivos, en este caso, el compilado ".o" (como los archivos en c).
-
-git clone https://github.com/clases-julio/p0-welcome-cnebril2020 pc0 --> te renombra el prompt a "p0" (probar).
+* `git clone <url del repositorio> <"X">` --> renombra el prompt a **X**.

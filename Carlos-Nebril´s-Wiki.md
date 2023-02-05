@@ -5,17 +5,15 @@ En esta clase nos iniciamos en el entorno de GitHub, cubriendo algunas de sus he
 | Command | Description |
 | ------- | ----------- |
 | `git clone <nombre del repositorio>` | Hacemos una copia local del código en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet.  |
-| `git branch` | List branches (the asterisk denotes the current branch) |
+| `vim README.md` | Usamos cualquier editor de textos (en este caso "vim") para modificar lo que seria nuestra piedra angular del repositorio: **README.md**. |
+| `git status`  | Conseguimos saber si queda algún archivo por introducir en el seguimiento (documento creado recientemente) o algún otro cambio que hayamos realizado. |
+| `git add <nombre del archivo>` | Introducimos en el seguimiento un archivo. |
+| `git commit -m <comentario>` | Confirmamos los cambios una vez hemos introducido los archivos en seguimiento. |
+| `git commit -a`  | Confirmamos todos los cambios sin necesidad de hacer seguimiento a ningún archivo. |
+| `git push` | Actualizo los cambios en la nube. GitHub te pedirá tu contraseña, en realidad, se refiere al **token**. |
 
-
-1. `git clone <nombre del repositorio>` 
-* Hacemos una copia local del codigo en la nube. De esta forma podemos editar el código fácilmente sin depender de conexión a internet. 
-2. `vim README.md`
-* Usamos cualquier editor de textos (en este caso "vim") para modificar lo que seria nuestra piedra angular del repositorio: **README.md**.
-3. `git status` 
-* Conseguimos saber si queda algún archivo por introducir en el seguimiento (documento creado recientemente) o algún otro cambio que hayamos realizado.
-4. `git add <nombre del archivo>`
-* Introducimos en el seguimiento un archivo.
+4. 
+* 
 5. `git commit -m <comentario>`
 * Confirmamos los cambios una vez hemos introducido los archivos en seguimiento.
 6. `git commit -a` 

@@ -22,4 +22,4 @@ Si has hecho varias modificaciones se puede hacer sin el amen --> se puede hacer
 
 archivos compilados --> no se meten en seguimiento. Los codigos se compilan en cada maquina, para que subir un compilado si lo vas a volver a generar. Se puede dejar sin seguimiento a alguenos archivos, en este caso, el compilado ".o" (como los archivos en c).
 
-git clone https://github.com/clases-julio/p0-welcome-cnebril2020 pc0 --> te renombra el prompt a "p0" (probar)
+git clone https://github.com/clases-julio/p0-welcome-cnebril2020 pc0 --> te renombra el prompt a "p0" (probar).

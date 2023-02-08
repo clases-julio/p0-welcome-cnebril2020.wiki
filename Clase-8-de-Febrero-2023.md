@@ -27,4 +27,4 @@ return 0; // indicate that program ended successfully
 * explicar los ejemplos de ejecución de los programas de la ppt
 * camelcase: getTotal --> notación mas útil (al hacer doble click en get_total te la separa en 2)
 * grupo de desarrollo --> se usan librerias (".h") #include "library.h"
-* fichero de configuración para añadir la herramiento make
+* fichero de configuración para añadir la herramiento make --> desarrollar en casa

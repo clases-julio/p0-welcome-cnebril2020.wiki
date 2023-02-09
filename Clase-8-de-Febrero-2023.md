@@ -45,14 +45,19 @@ A continuación, y de forma resumida, esto es lo que sucede:
 2. RAM: memoria rápida pero volátil donde se aloja el ejecutable (en caso de reiniciar el ordenador, la información se borra)
 3. El procesador lo ejecuta y tiene el PC (puntero de cola) guiándole desde el archivo alojado en la RAM.
 
-## Comentarios 
+## Comentarios y/o recomendaciones
 
-* using namespace std: puedes omitir poner "std::cout" todo el tiempo (cin: teclado --> entrada estandar [aunque se puede modificar], cout: pantalla --> salida estándar)
-* comentar en el programa
+* 'cin' --> entrada estándar, normalmente es el teclado (aunque se puede modificar).
+* 'cout' --> salida estándar, la terminal.
+* Si usas ```using namespace std``` puedes omitir escribir "std::cout" todo el tiempo.
+* Comentar el programa es un hábito muy útil de cara a futuras experiencias laborales, donde se trabajan en espacios colaborativos.
+* Se recomienda usar 'camelCase', un estilo de escritura que consiste en separar palabras con mayúsculas empezando siempre la palabra con minúscula. Ej: getTotal (para el nombre de una función)
 
-* explicar los ejemplos de ejecución de los programas de la ppt
-* camelcase: getTotal --> notación mas útil (al hacer doble click en get_total te la separa en 2)
-* grupo de desarrollo --> se usan librerias (".h") #include "library.h"
-* fichero de configuración para añadir la herramiento make --> desarrollar en casa
+
+
+
+explicar con mas enfásis los ejemplos de ejecucion de los programas de la ppt
+grupo de desarrollo --> se usan librerias (".h") #include "library.h"
+fichero de configuración para añadir la herramiento make --> desarrollar en casa
 
 

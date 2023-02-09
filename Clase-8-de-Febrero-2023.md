@@ -28,3 +28,6 @@ return 0; // indicate that program ended successfully
 * camelcase: getTotal --> notación mas útil (al hacer doble click en get_total te la separa en 2)
 * grupo de desarrollo --> se usan librerias (".h") #include "library.h"
 * fichero de configuración para añadir la herramiento make --> desarrollar en casa
+
+
+[![Captura-desde-2023-02-08-11-40-59.png](https://i.postimg.cc/NMhPx88s/Captura-desde-2023-02-08-11-40-59.png)](https://postimg.cc/PL44XwF9)

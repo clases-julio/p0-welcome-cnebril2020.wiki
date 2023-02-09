@@ -35,6 +35,10 @@ Se recomienda usar **Gedit** (editor de textos de Linux) para editar código, he
 
 ## Makefile
 *explicar el fichero makefile con el ejemplo de la ppt y aprovechar para explicar, por encima, librerías.
+*explicar con mas enfásis los ejemplos de ejecucion de los programas de la ppt
+*grupo de desarrollo --> se usan librerias (".h") #include "library.h"
+*fichero de configuración para añadir la herramiento make --> desarrollar en casa
+
 
 ## ¿Como se ejecuta internamente un programa?
 
@@ -56,11 +60,5 @@ A continuación, y de forma resumida, esto es lo que sucede:
 * Comentar el programa es un hábito muy útil de cara a futuras experiencias laborales, donde se trabajan en espacios colaborativos.
 * Se recomienda usar 'camelCase', un estilo de escritura que consiste en separar palabras con mayúsculas empezando siempre la palabra con minúscula. Ej: getTotal (para el nombre de una función)
 
-
-
-Notas personales:
-*explicar con mas enfásis los ejemplos de ejecucion de los programas de la ppt
-*grupo de desarrollo --> se usan librerias (".h") #include "library.h"
-*fichero de configuración para añadir la herramiento make --> desarrollar en casa
 
 

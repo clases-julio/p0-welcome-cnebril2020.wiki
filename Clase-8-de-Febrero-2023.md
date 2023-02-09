@@ -1,11 +1,11 @@
-# Introdución a C++
+# Introducción a C++
 
 ## Analizando '_Helloworld_'
 
 Empezamos la travesía de esta asignatura con lo que va a ser nuestro compañero hasta el fin del cuatrimestre: **C++**. Empezamos analizando el típico *holamundo* tanto por ser uno de los programas mas básicos como por su relevancia historia.
 
 ``` 
-#include <iostream>                    // libreria necesaria para ejecutar el programa (esencial en todos los programas)
+#include <iostream>                    // librería necesaria para ejecutar el programa (esencial en todos los programas)
 int main() {                           // el programa empieza la ejecución
 std::cout << "Hello world in C++!\n";  // se muestra por la salida estándar (terminal) la cadena de caracteres
 return 0;                              // indica que la función 'main' finalizó correctamente (se puede usar también 'EXIT_SUCCESS')
@@ -15,9 +15,9 @@ return 0;                              // indica que la función 'main' finaliz�
 
 1. Instalar GCC (compilador): sudo apt-get install build-essential
 2. Para compilar se usa el comando: ``` g++ -o helloworld helloworld.cpp ``` (si se omite el "-o" se le asigna un nombre genérico al archivo "a.out")
-3. Ejecución: ```./<nombre del ejecutable> ``` (se usa ./ para indicar que esta en el directorio concreto donde estas, no como se hace por defecto que se busca en el raiz "/")
+3. Ejecución: ```./<nombre del ejecutable> ``` (se usa ./ para indicar que esta en el directorio concreto donde estas, no como se hace por defecto que se busca en el raíz "/")
 
-## Editar codigo.
+## Editar código.
 
 Se recomienda usar **Gedit** (editor de textos de Linux) para editar código, herramienta sencilla pero potente. Usando Pycharm o Visual Studio Code no somos realmente de lo que hay debajo. Se recomiendan configurar un par de detalles para no tener ningun problema en el futuro:
 
@@ -27,11 +27,14 @@ Se recomienda usar **Gedit** (editor de textos de Linux) para editar código, he
   <img src="https://i.postimg.cc/Vsb7W9wr/Captura-desde-2023-02-08-11-34-33.png">
 </p>
 
-2. Diferenciar entre espacios y tabuladores. Esta opcion te ermite que sea mas visual diferenciar entre estos dos espaciadores que a menudo se confunden.
+2. Diferenciar entre espacios y tabuladores. Esta opción te permite que sea mas visual diferenciar entre estos dos espaciadores que a menudo se confunden.
 
 <p align="center">
   <img src="https://i.postimg.cc/NMhPx88s/Captura-desde-2023-02-08-11-40-59.png">
 </p>
+
+## Makefile
+*explicar el fichero makefile con el ejemplo de la ppt y aprovechar para explicar, por encima, librerías.
 
 ## ¿Como se ejecuta internamente un programa?
 
@@ -55,9 +58,9 @@ A continuación, y de forma resumida, esto es lo que sucede:
 
 
 
-
-explicar con mas enfásis los ejemplos de ejecucion de los programas de la ppt
-grupo de desarrollo --> se usan librerias (".h") #include "library.h"
-fichero de configuración para añadir la herramiento make --> desarrollar en casa
+Notas personales:
+*explicar con mas enfásis los ejemplos de ejecucion de los programas de la ppt
+*grupo de desarrollo --> se usan librerias (".h") #include "library.h"
+*fichero de configuración para añadir la herramiento make --> desarrollar en casa
 
 

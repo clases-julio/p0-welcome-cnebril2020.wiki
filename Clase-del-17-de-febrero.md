@@ -30,12 +30,13 @@ Mirar lo de declarar variables en tiempo de ejecución y tiempo de compilación 
 
 Sobrecarga de metodos tambien funciona con el constructor del objeto (__init__ de python). Numero y tipos de argumentos --> en eso se diferencian los métodos sobrecargados.
 
-Hacer un buen Análisis/Diseño del problema ahorra mucho tiempo en la implementación. Encapsulación --> recurrir a una clase global que relacione todos los objetos propios de esta. Herencia --> nos permite reutilzar codigo y jerarquizarlo todo. 
+Hacer un buen Análisis/Diseño del problema ahorra mucho tiempo en la implementación. Encapsulación --> recurrir a una clase global que relacione todos los objetos propios de esta. Herencia --> nos permite reutilzar codigo y jerarquizarlo todo. Polimorfismo se resuelve en tiempo de ejecución. Array de animales pero luego cada animal hace su sonido dependiendo de su +makeSound().
 
 Para obtener una visión global del código, sobretodo en proyectos grande, su usa UML representa graficamente todos los objetos y las relaciones que existen entre ellos. 
 
+Principio de ocultación --> atributos ocultos de cada clase, no se debe poder cambiar el estado interno de la clase, pero si del objeto. Desde un objeto no se debe cambiar los atributos internos de cada clase (plantilla, Animal()) se tiene que hacer a tráves de la interfaz, que tiene efecto en cada objeto particular.
 
-
+Usar verbos en funciones: isdigit(), setTime(), printUniversal()
 
 
 

@@ -1,16 +1,17 @@
 # Introducción a POO
+## ¿Que es la programación orientada a objetos?
 
-c++ --> se basa en c pero se le añade la programación orientada a objetos.
+Para responder esta pregunta, primero tenemos que repasar que es la programación estructurada. La programación estructurada es, básicamente, la forma habitual de programar, es decir, se sigue el flujo de ejecución secuencialmente marcado por el **puntero de cola** (PC). Todo el código forma parte del main y se sigue el orden establecido (de arriba a abajo) consultando las funciones pertinentes en cada caso.
 
-java y c++ usan clases no clonación de objetos como python. 
+Ahora sí, la Programación Orientada a Objetos, con siglas POO, es un paradigma distinto de programación en el que se pretende abordar el problema de una forma mas intuitiva para los humanos. Nosotros pensamos en sillas no en conjuntos de respaldos y patas, es decir, pensamos en **objetos**.
 
-programación estructurada: forma habitual de programar. Se sigue el fuljo de ejecución de forma secuencial, empezando con la primera instrucción y siguiendo el puntero de cola. 
+## ¿Que paradigma de programación elegimos?
 
-POO --> forma de abordar el problema diferente, se asemeja mas a la vida real.
+Para saber que tipo de programación hemos de usar en un problema u otro, tenemos que saber los requisitos específicos de este mismo, por ejemplo:
+1. Si queremos que nuestro programa sea mas óptimo y con bajo uso de memoria --> usaremos C o C++<sup>[1](#referencias)</sup> (al ser lenguajes de bajo nivel, el compilador tiene que hacer menos traducción a la CPU, es decir, el código del programador se diferencia menos del código ensamblador.)
+2. En cambio si queremos un acercamiento al problema mas intuitivo, en general, se usaran lenguajes como java<sup>[2](#referencias)</sup> o C++ donde el uso de objetos facilita la vida al programador. 
 
-puede haber diversos motivos para elegir el programa que vamos a usar, como puede ser la optimización y el bajo uso de memoria --> en este caso se usara c o c++.
-
-Lenguaje de alto nivel de abstracción del lenguaje de la máquina.
+## POO un poco mas en detalle
 
 Objetos: tener claras las caracteristicas generales y los especificos de cada objeto. Por ejemplo Person() contiene diferentes atributos: nombre, edad... y Profesor() es una Person() con caracteristicas especificas como puede ser departamento, especificación...
 
@@ -40,5 +41,9 @@ Usar verbos en funciones: isdigit(), setTime(), printUniversal()
 
 
 
+****
+#### Referencias
+[1] C++ es un lenguaje de programación basado en C, aunque se le añade la implementación de objetos para ser funcional en POO.
+[2] Java y C++ usan clases, de las cuales creamos objetos, no clonación de objetos como python (en python todo son objetos). 
 
 

@@ -1,1 +1,3 @@
-practicas!
+## Primera práctica del cuatrimestre
+
+Damos comienzo a la parte práctica de la asignatura, desarrollando nuestros primeros programas en C++. Empieza el típico periodo de adaptación de la sintaxis propio de todos los lenguajes de programación. Adjunto el archivo README.md de las prácticas, donde desglosaré todas y cada uno de las soluciones a cada ejercicio. [Acompáñame](https://github.com/clases-julio/p1-introcpp-cnebril2020#p1-introcpp) en esta aventura...

@@ -13,37 +13,45 @@ Para saber que tipo de programación hemos de usar en un problema u otro, tenemo
 
 ## POO un poco mas en detalle
 
-Objetos: tener claras las caracteristicas generales y los especificos de cada objeto. Por ejemplo Person() contiene diferentes atributos: nombre, edad... y Profesor() es una Person() con caracteristicas especificas como puede ser departamento, especificación...
+Para indagar mas en la materia hay que distinguir muy bien entre una serie de conceptos clave para la POO:
 
-Atributos de objetos: normalmente sulen ser privados --> desde fuera no se puede ni ver ni modificar. Por otra parte, existen metodos que te permiten ver o modificar los atributos, por ejemplo, en la clase Animal() con atributos -"color" y -"patas" (el "-" significa privado) y dos métodos como +getColor() o +setColor(). Como consecuencia pueden haber clases hijas como Perro() o Gato() que hereden los atributos de Animal(). Se usa camelCase, las clases van en mayúscula.
+| Concepto | Description | Ejemplo |
+| ------ | ----------- | -----|
+| **Clase** | Plantilla sobre un tipo de dato. Es como un ```struct``` en C. | Persona() |
+| **Objeto** | Es un tipo de un clase específica | Carlos --> es tipo Persona() |
+| **Atributo** | Características de una clase, pueden ser de cualquier tipo, incluso una clase | Una Persona() tiene nombre, edad, dni y puede ser Profesor() |
 
-Las clases son como un tipo de datos.
+* En los objetos hay que tener claras las características generales y los específicos de cada objeto. Por ejemplo el objeto "Carlos" de tipo Persona() contiene diferentes atributos: nombre, edad... y "Julio" puede ser otro objeto de tipo Profesor() con características especificas como puede ser departamento, asignaturas... (aunque los dos son Persona(), ya que Profesor() hereda los atributos de la clase Persona())
 
-Los atributos pueden ser de cualquier tipo, incluso clases, ej: Dueño() tiene un atributo tipo Perro().
+* Los atributos de las clases pueden ser:
+1. Privados: desde fuera no se pueden ver ni modificar, aunque existen métodos que te permiten acceder a ellos (atributos públicos). 
+2. Públicos: conjunto de métodos que te permiten ver o modificar los atributos. A este conjunto se le llama **interfaz**. Tienen que estar bien definidas para poder comunicarse entre objetos.
 
-objeto = atributos + metodos
+##### Ejemplo
+En una clase ficticia llamada Animal() existen atributos como el "-color" o las "-patas", donde el "-" significa privado, y existen dos métodos públicos "+getColor()" y "+setColor" (para obtener o modificar el color del animal respectivamente).
 
-Interfaz: metodos públicos de una clase concreta. Tienen que estar bien definidas para poder comunicarse entre objetos. De Animal() a Perro() y Gato() hay muchos niveles mas. 
- 
-La clase es una estructura (como un struct en C). Defines una clase Perro() y luego tienes a Goofy como objeto que es de tipo Perro() y metodos. Al declarar "int num" es como si hiecese "Perro goofy". 
 
-Mirar lo de declarar variables en tiempo de ejecución y tiempo de compilación (mirar foto). En C y C++ no hay recolector de memoria, es decir, las varibles que surgen en ejecución y se guardan en el montón/heap en el momento que nada apunta a ellas las tengo que eliminar yo manualmente, no como en java que hay un recolector de basura que, automaticamente, lo hace el solo. Las variables de compilación son las que yo defino en mi programa se guardan en static/data. 
+## Fundamentos de POO
 
-Sobrecarga de metodos tambien funciona con el constructor del objeto (__init__ de python). Numero y tipos de argumentos --> en eso se diferencian los métodos sobrecargados.
+1. Herencia. Es fundamental para este paradigma de programación, ya que permite heredar atributos de una clase mas general, por ejemplo, Perro() tiene muchas características propias pero en definitiva, se trata de un Animal(). Nos permite reutilizar código y jerarquizarlo todo.
+2. Encapsulación. Consiste en hacer un buen A/D (análisis y diseño) donde exista una relación entre los objetos con una cierta jerarquía. La encapsulación pretende no dejar ninguna clase "colgada", es decir, que no tenga nada que ver con ninguna clase implementada.
+3. Polimorfismo<sup>[3](#referencias)</sup>. Hay flexibilidad a la hora de tratar con los objetos, es decir, en algún momento determinado nos convendrá tratar a un perro como Perro() y en otro como Animal(). 
+4. Principio de ocultación. Los atributos ocultos de cada clase, no se debe poder cambiar el estado interno de la clase, pero si del objeto. Desde un objeto no se debe cambiar los atributos internos de cada clase, se tiene que hacer a través de la interfaz.
 
-Hacer un buen Análisis/Diseño del problema ahorra mucho tiempo en la implementación. Encapsulación --> recurrir a una clase global que relacione todos los objetos propios de esta. Herencia --> nos permite reutilzar codigo y jerarquizarlo todo. Polimorfismo se resuelve en tiempo de ejecución. Array de animales pero luego cada animal hace su sonido dependiendo de su +makeSound().
+## Comentarios 
 
-Para obtener una visión global del código, sobretodo en proyectos grande, su usa UML representa graficamente todos los objetos y las relaciones que existen entre ellos. 
+* Hacer un buen Análisis/Diseño del problema ahorra mucho tiempo en la implementación. 
+* UML es un tipo de lenguaje de programación que nos permite obtener una visión global del código, sobretodo en proyectos grandes, donde se representan gráficamente todos los objetos y las relaciones que existen entre ellos. 
+* En C y C++ no hay recolector de memoria, es decir, las variables que surgen en ejecución y se guardan en el montón/heap y, en el momento que nada apunta hacia ellas, las tengo que eliminar manualmente. Esto no ocurre, por ejemplo, en java donde si existe un recolector de basura que, automáticamente, lo gestiona independientemente. Las variables de compilación son las que yo defino en el código de mi programa y se guardan en static/data. 
 
-Principio de ocultación --> atributos ocultos de cada clase, no se debe poder cambiar el estado interno de la clase, pero si del objeto. Desde un objeto no se debe cambiar los atributos internos de cada clase (plantilla, Animal()) se tiene que hacer a tráves de la interfaz, que tiene efecto en cada objeto particular.
 
-Usar verbos en funciones: isdigit(), setTime(), printUniversal()
+
 
 
 
 ****
-#### Referencias
-[1] C++ es un lenguaje de programación basado en C, aunque se le añade la implementación de objetos para ser funcional en POO.
-[2] Java y C++ usan clases, de las cuales creamos objetos, no clonación de objetos como python (en python todo son objetos). 
-
+###### Referencias
+[1] C++ es un lenguaje de programación basado en C, aunque se le añade la implementación de objetos para ser funcional en POO.  
+[2] Java y C++ usan clases, de las cuales creamos objetos, no clonación de objetos como python (en python todo son objetos).  
+[3] Un ejemplo de polimorfismo sería tener un array de perros (tipo Perro()) y gatos (tipo Gato()) englobándolos como Animales() pero a la hora de usar un método especifico de cada clase, ahí si que se diferencian por ser gatos o perros.
 

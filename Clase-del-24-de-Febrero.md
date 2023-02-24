@@ -7,3 +7,4 @@
 2. Mayor facilidad en el mantenimientos de código
 3. Estructura sencilla y intuitiva, si se define bien claro.
 
+* Crear un constructor para cada clase

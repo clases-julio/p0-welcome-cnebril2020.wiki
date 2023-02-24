@@ -40,7 +40,8 @@ En una clase ficticia llamada Animal() existen atributos como el "-color" o las 
 
 ## Comentarios 
 
-* Hacer un buen Análisis/Diseño del problema ahorra mucho tiempo en la implementación. 
+* Antes de programar detectamos los objetos, que características tienen y la relación que existe entre ellos. Posteriormente definimos las clases con las que vamos a instanciar los objetos en sí. 
+* Hacer un buen Análisis/Diseño del problema ahorra mucho tiempo en la implementación.
 * UML es un tipo de lenguaje de programación que nos permite obtener una visión global del código, sobretodo en proyectos grandes, donde se representan gráficamente todos los objetos y las relaciones que existen entre ellos. 
 * En C y C++ no hay recolector de memoria, es decir, las variables que surgen en ejecución y se guardan en el montón/heap y, en el momento que nada apunta hacia ellas, las tengo que eliminar manualmente. Esto no ocurre, por ejemplo, en java donde si existe un recolector de basura que, automáticamente, lo gestiona independientemente. Las variables de compilación son las que yo defino en el código de mi programa y se guardan en static/data. 
 

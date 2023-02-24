@@ -2,36 +2,27 @@
 
 Probablemente la práctica mas importante del cuatrimestre, aunque no se exija programar. Uno de los objetivos principales es conseguir una visión global de la programación, es decir, orquestar bien las relaciones de los objetos entre si y , por supuesto, definir bien estos mismos.
 
+## Ejemplo propuesto en clase
+<div align='center'>
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/s2TSRN7f/ejemplo-UML.jpg' border='0' alt='ejemplo-UML'/></a>
+</div>
+
+Tipos de **CLASES**:
+1. Clase simple: clase normal explicada con mas detalle en un post previo, puedes acceder [aquí](https://github.com/clases-julio/p0-welcome-cnebril2020/wiki/Clase-del-17-de-febrero#poo-un-poco-mas-en-detalle-en-c).
+2. Clase abstracta (letras en cursiva): se trata de una clase vacía, se usa para que se respete la interfaz. Ejemplo: El aire acondicionado de un coche o de una habitación son los dos → tipo AireAcondicionado, aunque internamente, sus circuitos internamente son muy diferentes. El hecho de que tengan las mismas instrucciones, es decir, métodos públicos, es decir, la interfaz, es lo que hace que una clase abstracta sea necesaria.
+
+Familia de las **FLECHAS**:
+1. Rombo relleno: si como poco va a contener uno obligatoriamente. Ejemplo: la clase Dashboard no tendría sentido sin ningún InfoSensor (No está incluida en la interfaz de flechas, para usarla escribimos → lt=<<<<<-).  Se trata de una relación de composición, la clase dashboard esta compuesta por infosensores, tiene una colección de ellos (al menos uno).
+2. Rombo vacío: si tiene sentido la clase sin ningún objeto. Ejemplo: una biblioteca podría llegar a tener sentidos sin ningún libro, es decir, orientada al estudio.
+3. Flecha triángulo vacío: la clase hija apunta a la clase padre. Las flechas siempre van hacia arriba, por lo que la clase hija esta posicionada debajo. Ejemplo: un ciclomotor **ES** un vehículo → ciclomotor es la clase hija de vehículo. El verbo **SER** significa herencia.
+4. Flecha "mayor o menor que" ("→"): significa **"USA"** (del verbo usar). En términos de implementación son los #include. La clase Dashboard usa Tkinter.
+5. Flecha discontinua "mayor o menor que" ("- - >"): implementa esa clase. El CocheAC implementa la clase _AireAcondicionado_
+
 ## Instrucciones a tener en cuenta en UML
 
 * Implementar todos los métodos con **verbos** (**get**Data, **display**Vector(), etc.)
 * Getters y Setters (métodos para acceder a cada atributo) no se incluyen por lo general, el UML está para clarificar. Solo métodos propios de cada clase.
+* La cámara RGB hereda **getDato**, pero lo sobrescribe (overloading) por otra funcionalidad, ya que sus "datos" se conforman en una matriz. Se añade un comentario explicando esta peculiaridad, el color es elección propia aunque se exige un mínimo de coherencia.
 
-## Ejemplo propuesto en clase
 
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/66dTNPdr/ejemplo-UML.jpg' border='0' alt='ejemplo-UML'/></a>
-
-- rombo relleno: si como poco va a tener uno de algo. Biblioteca contiene un conjunto de libros --> podría llegar a tener sentido una biblioteca sin libros (para estudio) --> por lo tanto usaremos el rombo vacío. (para usar el rombo relleno hay que añadir un <)
-
-- La clase dashboard no tendría sentido que existiese sin ningun infosensor --> se implementa con el rombo relleno. (es como la barra laetral de linux)
-
-- Relación de composición: la clase dashboard esta compuesta por infosensores. (es decir tiene al menos uno) --> tiene una colección de infosensor (la clase Dashboard)
-
-- Flecha: herencia, las clases hijas siempre debajo de la padre. Las flechas siempre van hacia arriba (la flecha de herencia nunca va rellena)
-
-- Un ciclomotor ES un vehículo --> ciclomotor clase hija de vehículo. (Si dices un vehículo es un ciclomotor no tiene porqué)
-
-- Si está el verbo "SER" significa herencia. Hay distintos perfiles en los laboratorios: profesores, root, estudiantes pero todos SON usuarios. Todos heredan de la clase Usuario(). 
-
-- Dato: atributo en la clase padre de los sensores.
-
-- Flecha normal significa "USA"(del verbo usar): en terminos de impelementación son los #include. La clase Dashboard usa Tkinter
-
-- Clase abstracta: clase vacía. Se usa para que se respete la interfaz. El cómo usar el aire acondicionado en un coche que en una habitación es la misma, es decir, la interfaz pero cómo son internamente (el cableado) son muy diferentes. Para relacionar clases que, en esencia son lo mismo, pero en realidad son diferentes: se usan las clases vacías. VEr ejemplo de aire acondicionado
-
-- Flecha discontinua: implementa esa clase.
-
-- La cámara RGB cuando hereda getDato pero lo sobreescribe por otra cosa ya que sus "datos" se conforman por una matriz de datos. Se pone una cajita explicando esta pecularidad (con note en UML --> color el que te parezca conveniente (rojo si quieres que se respete si o si))
-
-- En el usuario invitado se sobreescribirian ciertos métodos para que cumpliese con tu implementación.
 

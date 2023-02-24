@@ -10,7 +10,7 @@
 
 - get y set por cada atributo (generalmente)
 
-- Métodos protegidos: métodos públicos solo para las clases hijas.
+- Métodos protegidos: métodos públicos solo para las clases hijas. Si los atributos son privados, las clases no heredan los atributos.
 
 - Herencia: en vez de crear una clase desde 0 heredas el codigo de una clase padre, ahorrando código.
 

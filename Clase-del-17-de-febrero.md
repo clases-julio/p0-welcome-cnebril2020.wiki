@@ -1,4 +1,4 @@
-# Introducción a POO
+# Introducción a POO 
 ## ¿Que es la programación orientada a objetos?
 
 Para responder esta pregunta, primero tenemos que repasar que es la programación estructurada. La programación estructurada es, básicamente, la forma habitual de programar, es decir, se sigue el flujo de ejecución secuencialmente marcado por el **puntero de cola** (PC). Todo el código forma parte del main y se sigue el orden establecido (de arriba a abajo) consultando las funciones pertinentes en cada caso.
@@ -11,15 +11,15 @@ Para saber que tipo de programación hemos de usar en un problema u otro, tenemo
 1. Si queremos que nuestro programa sea mas óptimo y con bajo uso de memoria --> usaremos C o C++<sup>[1](#referencias)</sup> (al ser lenguajes de bajo nivel, el compilador tiene que hacer menos traducción a la CPU, es decir, el código del programador se diferencia menos del código ensamblador.)
 2. En cambio si queremos un acercamiento al problema mas intuitivo, en general, se usaran lenguajes como java<sup>[2](#referencias)</sup> o C++ donde el uso de objetos facilita la vida al programador. 
 
-## POO un poco mas en detalle
+## POO un poco mas en detalle, en C++.
 
 Para indagar mas en la materia hay que distinguir muy bien entre una serie de conceptos clave para la POO:
 
 | Concepto | Descripción | Ejemplo |
 | ------ | ----------- | -----|
-| **Clase** | Plantilla sobre un tipo de dato. Es como un ```struct``` en C. | Persona() |
-| **Objeto** | Es un tipo de un clase específica. Tiene atributos particulares y métodos para operar con ellos. | Carlos --> es tipo Persona() |
-| **Atributo** | Características de un objeto, pueden ser de cualquier tipo, incluso una clase. | Una Persona() tiene nombre, edad, dni y puede ser Profesor() |
+| **Clase** | Plantilla sobre un tipo de dato. Es como un ```struct``` en C. Tiene atributos particulares y métodos para operar con ellos. | Persona() |
+| **Objeto** | Es un tipo de un clase específica. | Carlos --> es tipo Persona() |
+| **Atributo** | Características de una clase, pueden ser de cualquier tipo, incluso una clase. | Una Persona() tiene nombre, edad, dni y puede ser Profesor() |
 
 * En los objetos hay que tener claras las características generales y los específicos de cada objeto. Por ejemplo el objeto "Carlos" de tipo Persona() contiene diferentes atributos: nombre, edad... y "Julio" puede ser otro objeto de tipo Profesor() con características especificas como puede ser departamento, asignaturas... (aunque los dos son Persona(), ya que Profesor() hereda los atributos de la clase Persona())
 

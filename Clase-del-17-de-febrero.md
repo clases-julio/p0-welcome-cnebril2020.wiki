@@ -33,7 +33,7 @@ En una clase ficticia llamada Animal() existen atributos como el "-color" o las 
 
 ## Fundamentos de POO
 
-1. Herencia. Es fundamental para este paradigma de programación, ya que permite heredar atributos de una clase mas general, por ejemplo, Perro() tiene muchas características propias pero en definitiva, se trata de un Animal(). Nos permite reutilizar código y jerarquizarlo todo.
+1. Herencia. Es fundamental para este paradigma de programación, ya que permite heredar atributos de una clase mas general, por ejemplo, Perro() tiene muchas características propias pero en definitiva, se trata de un Animal(). Nos permite reutilizar código y jerarquizarlo todo. Se pueden sobrecargar métodos si es necesario en las clases hijas.
 2. Encapsulación. Consiste en hacer un buen A/D (análisis y diseño) donde exista una relación entre los objetos con una cierta jerarquía. La encapsulación pretende no dejar ninguna clase "colgada", es decir, que no tenga nada que ver con ninguna clase implementada.
 3. Polimorfismo<sup>[3](#referencias)</sup>. Hay flexibilidad a la hora de tratar con los objetos, es decir, en algún momento determinado nos convendrá tratar a un perro como Perro() y en otro como Animal(). 
 4. Principio de ocultación. Los atributos ocultos de cada clase, no se debe poder cambiar el estado interno de la clase, pero si del objeto. Desde un objeto no se debe cambiar los atributos internos de cada clase, se tiene que hacer a través de la interfaz.

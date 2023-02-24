@@ -1,18 +1,15 @@
-- Interfaz de usuario: no se exige pero estaría bien hacerlo.
+# Introducción a la práctica 2 → UML
 
-- Practica mas importante para ser analista --> tiene el código en la cabeza: crea y relaciona todos los objetos
+Probablemente la práctica mas importante del cuatrimestre, aunque no se exija programar. Uno de los objetivos principales es conseguir una visión global de la programación, es decir, orquestar bien las relaciones de los objetos entre si y , por supuesto, definir bien estos mismos.
 
-- Silla --> no lo vemos como un conjunto de cuatro patas y un respaldo, lo vemos simplemente como una silla.
+## Instrucciones a tener en cuenta en UML
 
-- Métodos tienen verbo.
+* Implementar todos los métodos con **verbos** (**get**Data, **display**Vector(), etc.)
+* Getters y Setters (métodos para acceder a cada atributo) no se incluyen por lo general, el UML está para clarificar. Solo métodos propios de cada clase.
 
-- getters y setters no se ponen por lo general, el UML está para clarificar. Solo métodos propios de cada clase.
+## Ejemplo propuesto en clase
 
-- get y set por cada atributo (generalmente)
 
-- Métodos protegidos: métodos públicos solo para las clases hijas. Si los atributos son privados, las clases no heredan los atributos.
-
-- Herencia: en vez de crear una clase desde 0 heredas el codigo de una clase padre, ahorrando código.
 
 - rombo relleno: si como poco va a tener uno de algo. Biblioteca contiene un conjunto de libros --> podría llegar a tener sentido una biblioteca sin libros (para estudio) --> por lo tanto usaremos el rombo vacío. (para usar el rombo relleno hay que añadir un <)
 

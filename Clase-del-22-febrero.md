@@ -9,7 +9,7 @@ Probablemente la práctica mas importante del cuatrimestre, aunque no se exija p
 
 ## Ejemplo propuesto en clase
 
-
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/66dTNPdr/ejemplo-UML.jpg' border='0' alt='ejemplo-UML'/></a>
 
 - rombo relleno: si como poco va a tener uno de algo. Biblioteca contiene un conjunto de libros --> podría llegar a tener sentido una biblioteca sin libros (para estudio) --> por lo tanto usaremos el rombo vacío. (para usar el rombo relleno hay que añadir un <)
 

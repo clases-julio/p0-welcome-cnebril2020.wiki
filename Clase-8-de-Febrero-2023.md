@@ -7,8 +7,8 @@ Empezamos la travesía de esta asignatura con lo que va a ser nuestro compañero
 ``` 
 #include <iostream>                    // librería necesaria para ejecutar el programa (esencial en todos los programas)
 int main() {                           // el programa empieza la ejecución
-std::cout << "Hello world in C++!\n";  // se muestra por la salida estándar (terminal) la cadena de caracteres
-return 0;                              // indica que la función 'main' finalizó correctamente (se puede usar también 'EXIT_SUCCESS')
+  std::cout << "Hello world in C++!\n";  // se muestra por la salida estándar (terminal) la cadena de caracteres
+  return 0;                              // indica que la función 'main' finalizó correctamente (se puede usar también 'EXIT_SUCCESS')
 }                                      // la función main se cierra
 ```
 ## Intrucciones para compilar y ejecutar.

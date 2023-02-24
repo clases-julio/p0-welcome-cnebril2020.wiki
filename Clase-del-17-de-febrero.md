@@ -24,8 +24,10 @@ Para indagar mas en la materia hay que distinguir muy bien entre una serie de co
 * En los objetos hay que tener claras las características generales y los específicos de cada objeto. Por ejemplo el objeto "Carlos" de tipo Persona() contiene diferentes atributos: nombre, edad... y "Julio" puede ser otro objeto de tipo Profesor() con características especificas como puede ser departamento, asignaturas... (aunque los dos son Persona(), ya que Profesor() hereda los atributos de la clase Persona())
 
 * Los atributos de las clases pueden ser:
-1. Privados: desde fuera no se pueden ver ni modificar, aunque existen métodos que te permiten acceder a ellos (atributos públicos). 
+1. Privados: desde fuera no se pueden ver ni modificar, aunque existen métodos que te permiten acceder a ellos (atributos públicos). Las clases hijas no heredan estos atributos.
 2. Públicos: conjunto de métodos que te permiten ver o modificar los atributos. A este conjunto se le llama **interfaz**. Tienen que estar bien definidas para poder comunicarse entre objetos.
+3. Protegidos: atributos privados heredados con posibilidad de heredarse por las clases hijas.
+
 
 ##### Ejemplo
 En una clase ficticia llamada Animal() existen atributos como el "-color" o las "-patas", donde el "-" significa privado, y existen dos métodos públicos "+getColor()" y "+setColor" (para obtener o modificar el color del animal respectivamente).

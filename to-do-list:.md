@@ -1,0 +1,3 @@
+- Terminar Clase 10 de Febrero 
+- Practica 1 --> README.md
+- Empezar UML (leer)

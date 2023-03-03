@@ -10,7 +10,9 @@
 
 * ejemplo create and destroy --> cuando se usa de forma implicíta el constructor y el destructor. Primero se invoca la varibale global (fuera de main). Creamos una copia que es igual para todo el mundo --> sobrevive hasta el final porque es una copia para todo el mundo excepto la global porque esta fuera de main. Esta es la forma "natural" de destrucción de variables y de forma implícita se usa el destructor aunque no lo llamemos. DEstructores solo hay 1 y sin argumentos el conctructor puede haber varios y pueden recibir argumentos. Cuando nuestra varibale deje de tener vida, se invoca el destructor de forma implícita. Nos va a hacer falta el destructor (porque ahora no hacía falta) cuando definamos un artibuto de forma dinámica con "new".
 
-* exit o return --> lo normal es usar un return. Hacer un exit es muy abrupto.
+* exit o return --> lo normal es usar un return. Hacer un exit es muy abrupto. 
+
+* La gracia de definir atributos privados es no poder acceder a ellos, salvo por métodos. Hacerlo por referencia esta mal
 
 
 

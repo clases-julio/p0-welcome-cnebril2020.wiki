@@ -9,7 +9,7 @@ Probablemente la práctica mas importante del cuatrimestre, aunque no se exija p
 
 Tipos de **CLASES**:
 1. Clase simple: clase normal explicada con mas detalle en un post previo, puedes acceder [aquí](https://github.com/clases-julio/p0-welcome-cnebril2020/wiki/Clase-del-17-de-febrero#poo-un-poco-mas-en-detalle-en-c).
-2. Clase abstracta (letras en cursiva): se trata de una clase vacía, se usa para que se respete la interfaz. Ejemplo: El aire acondicionado de un coche o de una habitación son los dos → tipo AireAcondicionado, aunque internamente, sus circuitos internamente son muy diferentes. El hecho de que tengan las mismas instrucciones, es decir, métodos públicos, es decir, la interfaz, es lo que hace que una clase abstracta sea necesaria.
+2. Clase abstracta (letras en cursiva): se trata de una clase vacía, se usa para respetar la interfaz. Ejemplo: El aire acondicionado de un coche o de una habitación son los dos → tipo AireAcondicionado, aunque internamente, sus circuitos son muy diferentes. El hecho de que tengan las mismas instrucciones, es decir, métodos públicos, es decir, la interfaz, es lo que hace que una clase abstracta sea necesaria.
 
 Familia de las **FLECHAS**:
 1. Rombo relleno: si como poco va a contener uno obligatoriamente. Ejemplo: la clase Dashboard no tendría sentido sin ningún InfoSensor (No está incluida en la interfaz de flechas, para usarla escribimos → lt=<<<<<-).  Se trata de una relación de composición, la clase dashboard esta compuesta por infosensores, tiene una colección de ellos (al menos uno).

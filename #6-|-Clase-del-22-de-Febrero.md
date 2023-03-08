@@ -1,4 +1,4 @@
-# Introducción a la práctica 2 → UML
+# Introducción a la práctica relacionada con → UML
 
 Probablemente la práctica mas importante del cuatrimestre, aunque no se exija programar. Uno de los objetivos principales es conseguir una visión global de la programación, es decir, orquestar bien las relaciones de los objetos entre si y , por supuesto, definir bien estos mismos.
 

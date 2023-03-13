@@ -16,7 +16,7 @@ int main(){
   std::cout << "Character2:" << adios << std::endl;
 }
 ```
-Si introducimos Donde, al ejecutar el programa, su salida sería:
+Si introducimos "12345678901234567890", al ejecutar el programa, su salida sería:
 <p align="center">
 <img src="https://i.postimg.cc/x8xy1GMn/Screenshot-from-2023-02-18-20-41-51.png">
 </p>

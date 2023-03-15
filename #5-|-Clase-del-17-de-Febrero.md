@@ -26,7 +26,7 @@ Para indagar mas en la materia hay que distinguir muy bien entre una serie de co
 * Los atributos de las clases pueden ser:
 1. Privados: desde fuera no se pueden ver ni modificar, aunque existen métodos que te permiten acceder a ellos (atributos públicos). Las clases hijas no heredan estos atributos.
 2. Públicos: conjunto de métodos que te permiten ver o modificar los atributos. A este conjunto se le llama **interfaz**. Tienen que estar bien definidas para poder comunicarse entre objetos.
-3. Protegidos: atributos privados heredados con posibilidad de heredarse por las clases hijas.
+3. Protegidos: atributos privados con posibilidad de heredarse por las clases hijas.
 
 
 ##### Ejemplo

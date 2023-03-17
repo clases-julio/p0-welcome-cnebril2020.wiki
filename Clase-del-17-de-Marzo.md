@@ -1,8 +1,6 @@
 * Puede haber varios constructores, pero solo 1 destructor.
 
-### El modificador inline
-
-* Si dentro de un fichero de cabeceras (.h) especificas una función, el compilador decide si lo sustituye en el programa principal (normalmente lo hace si es pequeña la función). Si ocurre esto esta definiendo una función _inline_.  
+* El modificador inline. Si dentro de un fichero de cabeceras (.h) especificas una función, el compilador decide si lo sustituye en el programa principal (normalmente lo hace si es pequeña la función). Si ocurre esto esta definiendo una función _inline_.  
 
 (La CPU la gestiona el sistema operativo, si tengo _n_ procesos en el sistema, el SO reparte la CPU entre todos los procesos (mediante algoritmos específicos). Cuando está ejecutando un proceso 1, si salta a procesar el 2º de ellos y el 1º no ha acabado, se tiene que guardar su estado para cuando vuelva. Cuando pasa a procesar el 2º se produce un cambio de contexto, esto requiere un tiempo. Un proceso sale de la ejecución de la CPU, ya sea porque se te acaba el tiempo o bien porque el proceso hace una llamada al SO.) --> SE PRETENDE EXPLICAR EL CAMBIO DE CONTEXTO
 

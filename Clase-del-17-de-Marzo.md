@@ -12,7 +12,7 @@
 
 * "const" --> atributos que no queremos que cambie su valor. Si intentamos modificar una "const" el compilador nos avisa. Normalmente cuando declaramos una función que consulta una "const" (es decir que su valor no cambia), definimos la propia función como "const" también. Declarar "const" todos los métodos que no modifiquen el objeto. Ejemplo --> trabajamos con la clase Empleado() tiene 2 atributos de tipo "const" como serían la fecha de nacimiento y del contrato. 
 
-* static --> un atributo que se comparte entre todas las instancias de la clase. No tiene cada uno una copia del atributo, todas las instancias comparten el mismo atributo (si no fuese "static" cada uno tendría su propia copia de atributos).
+* static --> un atributo que se comparte entre todas las instancias de la clase. No tiene cada uno una copia del atributo, todas las instancias comparten el mismo atributo (si no fuese "static" cada uno tendría su propia copia de atributos). También pueden haber miembros/métodos estáticos
 
 * explicit --> hay que invocar de forma explícita al constructor (si no hay constructor se invoca uno por defecto). Si se usa "explicit" se fuerza a usar ese constructor, si no se pone ningún argumento, que se arme la clase con los atributos definidos en el constructor "explicit".
 

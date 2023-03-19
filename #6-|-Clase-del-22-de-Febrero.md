@@ -4,11 +4,11 @@ Probablemente la práctica mas importante del cuatrimestre, aunque no se exija p
 
 ## Ejemplo propuesto en clase
 <div align='center'>
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/s2TSRN7f/ejemplo-UML.jpg' border='0' alt='ejemplo-UML'/></a>
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/YqFP5Njx/ejemplo-UML.jpg' border='0' alt='ejemplo-UML'/></a>
 </div>
 
 Tipos de **CLASES**:
-1. Clase simple: clase normal explicada con mas detalle en un post previo, puedes acceder [aquí](https://github.com/clases-julio/p0-welcome-cnebril2020/wiki/Clase-del-17-de-febrero#poo-un-poco-mas-en-detalle-en-c).
+1. Clase simple: clase más común explicada con mas detalle en un post previo, puedes acceder [aquí](https://github.com/clases-julio/p0-welcome-cnebril2020/wiki/Clase-del-17-de-febrero#poo-un-poco-mas-en-detalle-en-c).
 2. Clase abstracta (letras en cursiva): se trata de una clase vacía, se usa para respetar la interfaz. Ejemplo: El aire acondicionado de un coche o de una habitación son los dos → tipo AireAcondicionado, aunque internamente, sus circuitos son muy diferentes. El hecho de que tengan las mismas instrucciones, es decir, métodos públicos, es decir, la interfaz, es lo que hace que una clase abstracta sea necesaria.
 
 Familia de las **FLECHAS**:

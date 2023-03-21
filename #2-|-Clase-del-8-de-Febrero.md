@@ -33,6 +33,10 @@ Se recomienda usar **Gedit** (editor de textos de Linux) para editar código, he
   <img src="https://i.postimg.cc/NMhPx88s/Captura-desde-2023-02-08-11-40-59.png">
 </p>
 
+En caso de no tener disponible este plugin, insertar en cualquier terminal estos comandos:
+1. ```sudo apt-get update -y```
+2. ```sudo apt-get install -y gedit-plugin-draw-spaces```
+
 ## Makefile
 *explicar el fichero makefile con el ejemplo de la ppt y aprovechar para explicar, por encima, librerías.
 *explicar con mas enfásis los ejemplos de ejecucion de los programas de la ppt
